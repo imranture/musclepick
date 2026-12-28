@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MusclePick: pick muscles on a 3D body and see every exercise for them, animated in 3D, with the studies behind the muscle tags. Free, no account." />
+    <!-- The body starts downloading with the page, not after the script has run. -->
+    <link rel="preload" href="./models/body.glb" as="fetch" crossorigin />
+    <!-- Stills shown until the 3D views draw; only the wide layout opens on them. -->
+    <link rel="preload" href="./posters/body.webp" as="image" media="(min-width: 721px)" />
+    <link rel="preload" href="./posters/barbell-bench-press.webp" as="image" media="(min-width: 721px)" />
+    <title>MusclePick: Exercises in 3D, Sorted by Muscle</title>
+    <script type="module" crossorigin src="./assets/index-CgzlYwma.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D9k5z1wR.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
